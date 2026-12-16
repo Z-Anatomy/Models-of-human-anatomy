@@ -3,3 +3,6 @@
 Licensing terms, authorship and credits for all Z-Anatomy repositories
 (human model, animal models, application) are maintained in a single
 reference document: **[Z-LICENSE](https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/edit?tab=t.0)**.
+
+For commercial use and other options, see
+**[How to use, support and collaborate](https://docs.google.com/document/d/1vEr0rKQdBe8EoU-WrbZ06LeP9Zig0FhvkxwH-zSGHoM/edit?tab=t.0)**.
