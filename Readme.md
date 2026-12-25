@@ -10,8 +10,8 @@ It is a template and requires the following installation to work properly.
 ## INSTALLATION  
     
 1: Download and install Blender (https://www.blender.org/)  
-2: Download 'Z-Anatomy_Template.zip'  
-3: Unzip it (but keep 'Z-Anatomy.zip' as it is)  
+2: On this repository's main page, choose Code > Download ZIP to download the repository archive.  
+3: Extract the repository archive, but leave the Z-Anatomy.zip file inside it zipped.  
 4: Open Blender  
 5: Click on the Blender-icon in the upper-left corner of the window  
 6: Choose 'Install Application Template' and select the 'Z-Anatomy.zip' file on your computer  
