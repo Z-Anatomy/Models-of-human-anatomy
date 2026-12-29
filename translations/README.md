@@ -1,8 +1,12 @@
 # Vietnamese for the human atlas
 
-[TA2.csv](../TA2.csv) contains a single **Tiếng Việt** column alongside the other languages. The column holds 7,298 Vietnamese names. [vi-references.txt](vi-references.txt) lists the 666 English spellings that help readers distinguish specific translations. The reference belongs to the English source entry. For example, *Spine* and *Vertebral column* both translate to *Cột sống*, and only *Spine* takes a reference.
+[TA2.csv](../TA2.csv) includes one **Tiếng Việt** column. The original identifiers and other language columns are unchanged.
 
-[How the terms were chosen](#how-the-terms-were-chosen) · [Full methodology in English (Word, 2 pages)](Vietnamese-terminology-methodology.docx?raw=1)
+## How the terms were chosen
+
+The atlas's 7,298 English entries and their existing *Terminologia Anatomica* (TA2) identifiers are used as the reference list. The translation combined atlas comparisons, AI assistance and manual review. The [full methodology report (Word, 2 pages)](Vietnamese-terminology-methodology.docx?raw=1) covers the sources, selection criteria, worked examples and limitations of the review.
+
+A blind back-translation check identified 534 possible differences in meaning (B) and 132 uncertain matches (C). For [these 666 entries](vi-references.txt), the optional Blender caption shows the English term in smaller type below the Vietnamese name. The flags indicate where comparison may help. They do not measure translation accuracy.
 
 ## Use in Blender 4.5 LTS
 
@@ -24,40 +28,9 @@
 | Temporal line | Đường thái dương | — |
 | Medial pectoral nerve | Thần kinh ngực trong | Medial pectoral nerve |
 
-The optional caption helper also shows the heading in the atlas text editor. The editor uses a single text size. Vietnamese mode omits the English article. This contribution contains terminology only. The original articles remain available in the file.
+The caption follows the English entry. For example, *Spine* and *Vertebral column* both translate to *Cột sống*, but only *Spine* has a reference line. The atlas text editor shows the same caption in a single text size.
 
-## How the terms were chosen
-
-The atlas's 7,298 English entries and their existing *Terminologia Anatomica* (TA2) identifiers are used as the reference list. The [methodology report](Vietnamese-terminology-methodology.docx?raw=1) describes the source material, AI tools, human decisions and five tables of examples and counts. The following summary covers the terminology contributed here.
-
-### Source review
-
-The 2014 Vietnamese edition of Sobotta retained the English labels on the figures. AI extracted 24,104 paired occurrences with page and figure references. They yielded 6,630 distinct English entries, including 515 with more than one Vietnamese rendering. The editor checked variants against the anatomical structure. For example, the same English label *superior vena cava* appeared with the Vietnamese names for both the superior and inferior vessels. The editor retained *Tĩnh mạch chủ trên*.
-
-After the first review, six AI agents independently translated 6,629 English entries without seeing the existing Vietnamese labels. Differences in form and equivalent synonyms were set aside. The editor reviewed 227 cases for loss of anatomical detail, professional usage, mistaken identity and ambiguity. Consolidation of numbered variants and other edits yielded 6,481 reference entries.
-
-### Three rounds of matching to TA2
-
-| Round | Basis for the Vietnamese names | Entries |
-| --- | --- | ---: |
-| 1 | 3,689 Sobotta matches, 303 equivalent synonyms and 43 general terms translated by AI | 4,035 |
-| 2 | 98 Yokochi matches, 13 equivalent synonyms and 1,469 names assembled or clarified using Sobotta components and context | 1,580 |
-| 3 | Blind comparison of four Vietnamese proposals, with Netter consulted where available and selected cases reviewed manually | 1,683 |
-| **Total** | **Unique English keys in the atlas** | **7,298** |
-
-In round 2, supporting evidence could cover individual anatomical components. The full TA2 phrase may be absent from the source. In round 3, AI compared only the Vietnamese proposals, with the model names hidden. The editor reviewed cases requiring decisions in groups 9 and 8b and selected entries in group 8a. Final edits harmonised spelling, number and related names while preserving distinctions such as side, location and anatomical level.
-
-### Why some names have an English reference
-
-The author shuffled all 7,298 Vietnamese labels and assigned opaque identifiers. An AI model translated the labels back to English without seeing the original English entries. A second pass specified human anatomy. The original terms were then joined for comparison.
-
-| Screening result | Entries | Display in Vietnamese |
-| --- | ---: | --- |
-| A · Meaning matched | 6,632 | Vietnamese term |
-| B · Back-translation suggested a different meaning | 534 | Vietnamese term with the original English term below |
-| C · Meaning remained uncertain | 132 | Vietnamese term with the original English term below |
-
-These results guide review. They cannot establish an error rate or confirm anatomical accuracy. The caption helper shows just the source term for the 666 entries in groups B and C. The working sheets, individual ratings and the 3,786 translated opening excerpts discussed in section 10 of the report are outside this contribution.
+This contribution covers terminology. Vietnamese mode hides the English articles and preserves them in the file. The translated definition excerpts discussed in section 10 of the report are separate.
 
 ## Data and compatibility
 
@@ -69,8 +42,10 @@ The generated `0.References.Tiếng Việt` text stores source terms separately 
 
 Run `python -m unittest discover -s translations` from the repository root to check the data and the table conversion without Blender.
 
-## Credits
+## Corrections and attribution
 
-Vietnamese terminology and editorial review by **Đỗ Thái Bình**. This material is for study. Independent anatomical review and corrections are welcome. To suggest a correction, include the English key, the proposed Vietnamese name and an anatomical reference.
+To suggest a correction, include the English entry, the proposed Vietnamese term and a supporting anatomical reference.
 
-The Vietnamese terminology follows [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) with attribution to Z-Anatomy and the Vietnamese contributor. See the [project licensing notes](../License.txt).
+The Vietnamese terminology is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [project licensing notes](../License.txt).
+
+Vietnamese terminology and editorial review by Đỗ Thái Bình.
