@@ -1,0 +1,666 @@
+Horizontal
+Median
+Coronal
+Axial
+Luminal
+Proximal
+Distal
+Ulnar
+Palmar
+Plantar
+Flexor
+Extensor
+Mamillary line
+Pronation
+Supination
+Opposition
+Reposition
+Lobule of auricle
+Helix
+Trunk
+Pelvis
+Perineum
+Anterior trunk
+Metacarpus
+Leg
+Great toe
+Little toe
+Parietal region
+Concha of auricle
+Cymba conchae
+Cavity of concha
+Auricular tubercle
+Eminentia conchae
+Eminentia fossae triangularis
+Palpebronasal fold
+Dorsum of nose
+Nasolabial sulcus
+Philtrum
+Pectoral region
+Scapular region
+Triangle of auscultation
+(Coccygeal foveola)
+Axillary fossa
+Radial foveola
+Regions of hand
+Hypothenar eminence
+Regions of digits of hand
+Lateral retromalleolar region
+Bony part of bone
+Metaphysis
+Apophysis
+Nasion
+Eminences of cerebral sulci
+(Palatine torus)
+Fossa for lacrimal sac
+Nasolacrimal canal
+Opening of nasolacrimal canal
+Nasopharyngeal meatus of cranium
+Sagittal border of parietal bone
+Parietal foramen
+Jugular tubercle
+Lambdoidal border of occipital bone
+(Vermian fossa)
+(Middle clinoid process)
+(Craniopharyngeal canal)
+Septum of sphenoidal sinuses
+Scaphoid fossa
+Vaginal process of sphenoid bone
+Pterygospinous process
+Semicanal for tensor tympani
+Semicanal for auditory tube
+Opening of vestibular canal
+Opening of cochlear canaliculus
+Petrosal fossula
+Sphenoidal margin of temporal bone
+Tympanosquamous fissure
+Cribriform foramina
+(Bony supreme nasal concha)
+Bony ethmoidal bulla
+Cuneiform part of vomer
+(Sutural bone)
+(Interparietal bone)
+Mental tubercle
+(Mandibular torus)
+Pterygoid fovea
+Crown of tooth
+Vestibular surface of tooth
+Mesial surface of tooth
+Distal surface of tooth
+Accessory root
+Crown pulp
+Root pulp
+Cartilages of ear
+Tail of helix
+Fissura antitragohelicina
+Groove of crus of helix
+Tragal lamina
+Cartilage of auditory tube
+Arytenoid articular surface
+Colliculus of arytenoid cartilage
+Oblong fovea
+Medial surface of arytenoid cartilage
+Cuneiform cartilage
+(Triticeal cartilage)
+Annular epiphysis
+Lateral sacral crest
+Sacral hiatus
+Groove for subclavian vein
+Tuberosity for serratus anterior muscle
+Floating ribs
+Supernumerary ribs
+Crest of neck of rib
+Jugular notch of sternum
+Deltoid tubercle
+Sternal end
+Sternal articular surface
+Lateral epicondyle of humerus
+Sublime tubercle
+Tubercle of scaphoid bone
+Tubercle of trapezium bone
+Trapezoid bone
+(Os centrale)
+Trochlea of phalanx of hand
+Proximal phalanx of second finger of hand
+Middle phalanx of second finger of hand
+Middle phalanx of fifth finger of hand
+Distal phalanx of third finger of hand
+Diagonal conjugate
+Median conjugate
+External conjugate
+Interspinous distance
+Ilium
+Intermediate zone
+Sacropelvic surface of ilium
+Medial lip of linea aspera
+Lateral epicondyle of femur
+Articular surface of medial condyle
+Bones of foot
+Lateral malleolar facet
+Medial malleolar facet
+Calcaneal tubercle
+Sustentaculum tali
+Groove for tendon of fibularis longus muscle of cuboid bone
+Calcaneal process
+(Os trigonum)
+Limbous suture
+Denticulate suture
+Schindylesis
+Complex joint
+Cylindrical joints
+Pivot joint
+Cranial syndesmoses
+Pterygospinous ligament
+Stylomandibular ligament
+Sagittal suture
+Occipitomastoid suture
+Sphenofrontal suture
+Squamous suture
+Parietomastoid suture
+Frontolacrimal suture
+Zygomaticomaxillary suture
+Ethmoidolacrimal suture
+Temporozygomatic suture
+Internasal suture
+Lacrimomaxillary suture
+Intermaxillary suture
+(Incisive suture)
+Palatomaxillary suture
+Dento-alveolar syndesmosis
+(Posterior intra-occipital synchondrosis)
+Tympanostapedial syndesmosis
+Ceratocricoid ligament
+Crico-arytenoid ligament
+Intervertebral symphysis
+Longitudinal bands of cruciform ligament
+Acromioclavicular ligament
+Medial cavity of sternoclavicular joint
+Sacciform recess of elbow joint
+Radiocapitate ligament
+Ulnocapitate ligament
+Scaphotrapeziotrapezoidal ligament
+Triquetrocapitate ligament
+Palmar capitohamate ligament
+Palmar trapezoideocapitate ligament
+Capitohamate interosseous ligament
+Trapezoideocapitate interosseous ligament
+Dorsal carpometacarpal ligaments
+Palmar carpometacarpal ligaments
+Collateral interphalangeal ligaments of hand
+Falciform process
+Interosseous membrane of leg
+Tibiofibular syndesmosis
+Zona orbicularis
+Patellotibial ligament
+Popliteofibular ligament
+Anterior tibiotalar ligament
+Dorsal calcaneocuboid ligament
+Cuboideonavicular joint
+Metatarsal interosseous ligaments
+Dorsal metatarsal ligaments
+Plantar metatarsal ligaments
+Fusiform muscle
+Two-bellied muscle
+Bipennate muscle
+Orbicular muscle
+Lateral attachment
+Aponeurosis
+Fasciae of muscles
+Compartment
+Retinaculum
+Fibrous sheath
+Vinculum tendinis
+Procerus muscle
+Tragicus muscle
+Antitragicus muscle
+Ceratoglossus muscle
+(Ceratocricoid muscle)
+Superficial investing cervical fascia
+Deep investing cervical fascia
+Alar fascia
+Infrahyoid bursa
+(Transversus nuchae muscle)
+Ventral parts of lateral intertransversarii lumborum muscles
+Thoracolumbar aponeurosis
+Spinalis capitis muscle
+Pectoral fascia
+Costocoracoid membrane
+Muscle of right hemidiaphragm
+Right hiatus for thoracic splanchnic nerves
+Muscle of left hemidiaphragm
+Left hiatus for thoracic splanchnic nerves
+Tendinous intersections
+Investing abdominal fascia
+Endo-abdominal fascia
+Postanal septum
+Puboperinealis muscle
+Puboprostaticus muscle
+Pelvic fasciae
+Infradiaphragmatic part of obturator fascia
+Tendinous arch of pelvic fascia
+Superficial part of anterior compartment of forearm
+Deep part of anterior compartment of forearm
+Flexor pollicis longus
+Superficial part of posterior compartment of forearm
+Deep part of posterior compartment of forearm
+Humeral head of supinator
+Adductor pollicis
+Ulnar canal
+(Subcutaneous acromial bursa)
+Tendon sheath of flexor pollicis longus
+Tendon sheaths of digits of hand
+Fibrous sheaths of digits of hand
+Annular part of fibrous sheath
+Synovial sheaths of digits of hand
+Vincula tendinum of hand
+Vinculum longum
+Vinculum breve
+Central band of extensor expansion of foot
+Superficial part of posterior compartment of leg
+Deep part of posterior compartment of leg
+Flexor hallucis brevis
+(Abductor of fifth metatarsal)
+Flexor digiti minimi of foot
+Muscular space
+Iliopectineal arch
+Inferior horn of falciform margin
+Intermuscular gluteal bursae
+Incisive papilla
+Oral cavity proper
+Vallate papillae
+Isthmus of fauces
+Cavity of pharynx
+Vault of pharynx
+(Pharyngeal bursa)
+Gastric areas
+Crypts of small intestine
+Hidden part of duodenum
+Sacral flexure of rectum
+Superior lateral flexure of rectum
+Inferior lateral flexure of rectum
+Anorectal junction
+Main portal fissure
+Fibrous appendix of liver
+Papillary process
+Perivascular fibrous capsule
+Left lateral division of liver
+Right medial division of liver
+Right lateral division of liver
+Superior sphincter of bile duct
+(Incisive duct)
+Limen nasi
+Olfactory groove
+Maxillary hiatus
+Nasopharyngeal meatus
+Ethmoidal cells
+Middle ethmoidal cells
+Corniculate tubercle
+Cuneiform tubercle
+Interarytenoid notch
+Medial segmental bronchus of right lung (BV)
+Medial segment of right lung (SV)
+Cardiac notch of left lung
+Phrenicomediastinal recess
+Cribriform area
+Detrusor vesicae
+Tubal extremity of ovary
+Corpus rubrum
+Corpus albicans
+Palmate folds
+Vaginal columns
+Epoophoron
+Longitudinal duct of epoophoron
+Transverse ductules of epoophoron
+Vesicular appendices
+Mons pubis
+Cleft of vulva
+Frenulum of labia minora
+Septum of corpora cavernosa of clitoris
+Fundiform ligament of clitoris
+(Inferior aberrant ductule)
+Appendix of testis
+(Appendix of epididymis)
+(Paradidymis)
+Cremasteric fascia
+(Vestige of processus vaginalis)
+Lateral surface of prostate
+Glans penis
+Frenulum of penis
+Fundiform ligament of penis
+Lamina propria of mesentery
+Hepatophrenic ligament
+Phrenicocoeliac part of suspensory muscle of duodenum
+Coeliacoduodenal part of suspensory muscle of duodenum
+Pararenal fat body
+Paracervix
+Cardinal ligament
+Rectococcygeus muscle
+Integrating system
+Adenohypophysis
+Pars nervosa of hypophysis
+Aortopulmonary paraganglia
+Sinus venosus
+Arteriolovenular anastomosis
+Notch of cardiac apex
+Inferior pyramidal space
+Commissures of semilunar leaflets of aortic valve
+Nodules of semilunar leaflets of pulmonary valve
+Lunules of semilunar leaflets of pulmonary valve
+Right auricle of heart
+Opening of superior vena cava
+Opening of inferior vena cava
+Openings of smallest cardiac veins
+Coarse apical trabeculations
+Superior vein of right lung
+Apicoposterior vein of left lung
+Lingular vein of left lung
+Superior vein of left lung
+Atrial anastomotic branch of circumflex artery of heart
+Smallest right atrial veins
+Medial segmental artery of liver
+Prepancreatic artery
+Inferior segmental artery of kidney
+Lateral sacral branches of median sacral artery
+Iliacus branch of iliolumbar artery
+Lateral sacral arteries
+Patent part of umbilical artery
+Pubic branch of obturator artery
+Lateral nasal branch of facial artery
+Parietal branch of middle meningeal artery
+Peridental branches of posterior superior alveolar artery
+Carotid syphon
+Lateral palpebral arteries
+Vascular circle of optic nerve
+Lateral nasal branches of posterior ethmoidal artery
+Medial palpebral arteries
+Inferior palpebral arch
+Anterior choroidal artery
+Callosomarginal artery
+Parietal branches of pericallosal artery
+Precommunicating cerebral artery
+Communicating carotid artery
+Arteries of spinal cord
+Postcentral arterial branch
+Prelaminar arterial branch
+Posterior spinal branch of posterior inf. cerebellar artery
+Proper cochlear artery
+Lateral posterior choroidal branch of post. cerebral artery
+Lateral occipital artery
+Temporal branches of lateral occipital artery
+Medial occipital artery
+Occipital branches of medial occipital artery
+Musculophrenic artery
+Oesophageal thyroid artery
+Acromial anastomosis
+Pectoral branches of thoraco-acromial artery
+Middle collateral artery
+Median artery
+Palmar carpal branch of ulnar artery
+Pericardial tributaries of azygos vein
+Musculophrenic veins
+Superior bulb of internal jugular vein
+Inferior bulb of internal jugular vein
+Superior palpebral vein
+External palatine vein
+Posterior parotid veins
+Emissary veins
+Parietal emissary vein
+Occipital emissary vein
+Internal carotid venous plexus
+Clival veins
+Vorticose veins
+Palpebral veins
+Occipital veins
+Superior anastomotic vein
+Posterior vein of corpus callosum
+Veins of medulla oblongata
+Veins of vertebral column
+Posterior external vertebral venous plexus
+Pectoral veins
+Intercapitular veins of hand
+Areolar venous plexus
+Basilic vein
+Lateral sacral veins
+Deep vein of penis
+Pubic vein
+Dorsalis pedis veins
+Veins of head of pancreas
+Great lymphatic vessels
+Pits of palatine tonsil
+Cleft of palatine tonsil
+Pits of pharyngeal tonsil
+Mandibular node
+Lateral superior jugular node
+Lateral inferior jugular node
+(Nodes around cardia)
+(Intermediate lacunar node)
+Lateral sacral nodes
+Pararectal nodes
+Distal deep inguinal node
+Ependyma
+Leptomeninges
+Cranial arachnoid
+Cranial subarachnoid cisterns
+Ambient cistern
+Cranial pia
+Taenia choroidea
+Tela choroidea
+Subparietal sulcus
+Collateral sulcus
+Rhinal sulcus
+Anterior paracentral gyrus
+Parietal operculum
+Limbic gyrus
+Subiculum
+Cornu ammonis
+Fasciolar gyrus
+Indusium griseum
+Pallium
+Isocortex
+Claustrum
+Nucleus basalis
+Ventral pallidum
+Corpus striatum
+Lentiform nucleus
+Sublentiform limb of internal capsule
+External capsule
+Splenium of corpus callosum
+Frontal forceps
+Occipital forceps
+Parietopontine fibres
+Mesencephalic corticonuclear fibres
+Pontine corticonuclear fibres
+Medullary corticonuclear fibres
+Crus of fornix
+Precommissural fibres
+Lamina affixa
+Taenia of fornix
+Pes hippocampi
+Collateral trigone
+Collateral eminence
+Habenula
+Habenular trigone
+Habenular sulcus
+Pulvinar
+Mamillary body
+Medial habenular nucleus
+Ventral posterior inferior nucleus
+Pulvinar nuclei
+Prethalamus
+Reticular nucleus of prethalamus
+Pregeniculate nucleus
+Nuclei of perizonal fields
+Subthalamic nucleus
+Perifornical nucleus
+Interstitial nucleus
+Habenular commissure
+Habenulo-interpeduncular tract
+Fasciculus subthalamicus
+Supra-optic commissures
+Dorsal supra-optic commissure
+Supraopticohypophysial tract
+Paraventriculohypophysial tract
+Pineal recess
+Supra-optic recess
+Lamina terminalis
+Taenia thalami
+Horizontal fissure
+Secondary fissure
+Culmen
+Declive
+Folium of vermis
+Tuber of vermis
+Dentate nucleus
+Emboliform nucleus
+Peduncle of flocculus
+Restiform body
+Juxtarestiform body
+Medial lemniscus
+Trigeminal lemniscus
+Spinal lemniscus
+Lateral lemniscus
+Mesencephalic nucleus of midbrain
+Parabigeminal nucleus
+Lateroposterior tegmental nucleus
+Pedunculopontine tegmental nucleus
+Cuneiform nucleus
+Intracuneiform nucleus
+Tegmental decussations
+Anterior tegmental decussation
+Posterior tegmental decussation
+Commissure of superior colliculi
+Nuclei of inferior colliculus
+Commissure of inferior colliculi
+Tegmentum of pons
+Anterior tegmental nucleus
+Raphe of pons
+Pontine raphe nuclei
+Posterior raphe nucleus
+Supragenual nucleus
+Genu of fibres of facial nerve
+Obex
+Cuneate tubercle
+Area postrema
+Retroambiguus nucleus
+Subhypoglossal nucleus
+Intercalated nucleus
+Lateral paragigantocellular nucleus
+Posterior paragigantocellular nucleus
+Raphe of medulla oblongata
+Raphe nuclei of medulla oblongata
+Pallidus raphe nucleus
+Obscurus raphe nucleus
+Magnus raphe nucleus
+Medial motor nuclei of spinal nerves
+Spinogracile fibres
+Lateral reticulospinal tract
+Spino-olivary tract
+Visceral ganglion
+Visceral plexus
+Gingival branches of superior alveolar nerves
+Sublingual nerve
+Utricular nerve
+Anterior ampullary nerve
+Lateral ampullary nerve
+Posterior ampullary nerve
+Internal branch of superior laryngeal nerve
+Intermediate supraclavicular nerves
+Lateral pectoral nerve
+Ansa pectoralis
+Medial pectoral nerve
+Lateral pectoral cutaneous branch of intercostal nerve
+(Furcal nerve)
+Cervical ganglia
+Middle cervical ganglion
+(Inferior cervical ganglion)
+Thoracic ganglia
+Lumbar ganglia
+Ganglion impar
+Jugular nerve
+Laryngopharyngeal nerves
+Aorticorenal ganglia
+Superior mesenteric ganglion
+Caroticotympanic nerves
+Iliac plexus
+Submandibular ganglion
+(Sublingual ganglion)
+Coeliac branches of posterior vagal trunk
+Phrenic ganglia
+Renal ganglia
+Pelvic ganglia
+External axis of eyeball
+Corona ciliaris
+Meridional fibres of ciliary muscle
+Circular fibres of ciliary muscle
+Ora serrata
+Macula
+Fovea centralis
+Ciliary zonule
+Zonular fibres
+Zonular spaces
+Radii of lens
+Posterior segment of eyeball
+Retrozonular space
+(Hyaloid artery)
+Ciliary glands
+Lacrimal caruncle
+Rivus lacrimalis
+Pars flaccida of tympanic
+Pars tensa of tympanic membrane
+Mallear prominence
+Cupular part of epitympanic recess
+Tympanic cavity proper
+Recesses of tympanic membrane
+Styloid prominence
+Tympanic cells
+Subiculum of promontory
+Ponticle of promontory
+Secondary tympanic membrane
+Crest of cochlear window
+Tubal cells
+Spherical recess
+Walls of vestibule
+Macula cribrosa superior
+Macula cribrosa media
+Macula cribrosa inferior
+Anterior bony ampulla
+Posterior bony ampulla
+Simple bony limb
+Helicotrema
+Scala tympani
+Vestibular lamella
+Tympanic lamella
+Foramina nervosa
+Lamina of modiolus
+Facial area
+Vertical crest
+Foramen singulare
+Cochlear area
+Tractus spiralis foraminosus
+Saccule
+Utricular duct
+Posterior semicircular duct
+Common membranous limb
+Ampullary membranous limbs
+Simple membranous limb
+Vestibular caecum
+Cupular caecum
+Basilar membrane
+Spiral limbus
+The integument
+Tactile elevations
+Hairs of head
+Eyelashes
+Hairs of beard
+Perionyx
+Perionyx (foot)
+Eponychium
+Retinaculum caudale
+Axillary process
+2: Muscular insertions
+Axial insertions
+Appendicular insertions
+Muscular insertions
+Bones of right hand
+References and movements
+Spine
