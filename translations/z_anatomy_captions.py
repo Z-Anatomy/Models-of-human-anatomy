@@ -21,6 +21,7 @@ ARTICLES = "0.Definitions." + VI
 _SUFFIX = re.compile(r"(?:\.(?:st|[lrtgijs]|[oe]\d*[lr]?|\d{3}))+\Z")
 _last_selection = None
 _handler = None
+_owner = object()
 _rows = {}
 _articles = {}
 
@@ -61,17 +62,29 @@ def caption(obj):
 
 def watch_selection():
     """Stock Z-Translate renames the active object without reselecting it."""
-    global _last_selection
     if not _rows:
         return None
+    selection_changed()
+    return 0.2
+
+
+def selection_changed():
+    global _last_selection
     ctx = bpy.context
     if ctx.screen:
         obj = ctx.active_object
         current = (ctx.screen.as_pointer(), obj.as_pointer(), obj.name) if obj else None
+        # Z-Def can select the original text *after* the active object changes.
+        # Track its editor as well so callback ordering cannot leave English visible.
+        z_def = getattr(ctx.scene, "zanatomy_def", None)
+        if current and z_def and z_def.sync_text:
+            editor = next((area.spaces.active for area in ctx.screen.areas
+                           if area.type == "TEXT_EDITOR"), None)
+            if editor and editor.text:
+                current += (editor.text.as_pointer(),)
         if current != _last_selection:
             _last_selection = current
             sync()
-    return 0.2
 
 
 def draw():
@@ -146,7 +159,9 @@ def sync():
         # An untranslated selection must never inherit the previous caption.
         if not row and space.text != display and not (obj and obj.get("z_translate_key")):
             continue
-        space.text = display if row else source
+        target = display if row else source
+        if space.text != target:
+            space.text = target
         space.top = 0
         area.tag_redraw()
 
@@ -154,6 +169,7 @@ def sync():
 @persistent
 def load(*_args):
     global _rows, _articles, _last_selection
+    bpy.msgbus.clear_by_owner(_owner)
     _last_selection = None
     _rows = {}
     _articles = {}
@@ -170,8 +186,13 @@ def load(*_args):
                 _articles = entries
         except ValueError:
             print("Z-Anatomy: invalid optional definition text")
-    if not bpy.app.background and not bpy.app.timers.is_registered(watch_selection):
-        bpy.app.timers.register(watch_selection)
+    if not bpy.app.background:
+        # Follow selections in the same UI update as Z-Def. The timer also
+        # catches object renames made in Python without an RNA notification.
+        for key in ((bpy.types.LayerObjects, "active"), (bpy.types.SpaceTextEditor, "text")):
+            bpy.msgbus.subscribe_rna(key=key, owner=_owner, args=(), notify=selection_changed)
+        if not bpy.app.timers.is_registered(watch_selection):
+            bpy.app.timers.register(watch_selection)
 
 
 def register():
@@ -182,6 +203,7 @@ def register():
 
 
 def shutdown():
+    bpy.msgbus.clear_by_owner(_owner)
     for callback in (load, watch_selection):
         if bpy.app.timers.is_registered(callback):
             bpy.app.timers.unregister(callback)
