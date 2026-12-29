@@ -28,7 +28,7 @@ The optional caption helper also shows the heading in the atlas text editor. The
 
 ## How the terms were chosen
 
-Đỗ Thái Bình used the atlas's 7,298 English entries and their existing *Terminologia Anatomica* (TA2) identifiers as the reference list. The [methodology report](Vietnamese-terminology-methodology.docx?raw=1) describes the source material, AI tools, human decisions and five tables of examples and counts. The following summary covers the terminology contributed here.
+The atlas's 7,298 English entries and their existing *Terminologia Anatomica* (TA2) identifiers are used as the reference list. The [methodology report](Vietnamese-terminology-methodology.docx?raw=1) describes the source material, AI tools, human decisions and five tables of examples and counts. The following summary covers the terminology contributed here.
 
 ### Source review
 
